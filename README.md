@@ -1,4 +1,4 @@
-# 🔍 Pre-Meeting Briefing Agent
+#  Pre-Meeting Briefing Agent
 
 **Walk into every meeting already knowing what happened this month.**
 
@@ -8,7 +8,7 @@ Built for **PS05 – Pre-Meeting Briefing Agent | AI Hackathon 2026**
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 Preparing for an important meeting often requires searching through multiple websites, news articles, announcements, and business updates.
 
@@ -18,7 +18,7 @@ Simply enter the company or person's name, provide the meeting context and purpo
 
 It analyses the collected information and generates a structured briefing to help users understand recent developments, identify important discussion points, and prepare meaningful questions before a meeting.
 
-## ✨ Key Features
+##  Key Features
 
 - **Automated Web Research:** Uses Tavily Search API to gather relevant information from multiple web sources.
 - **Focused Search Queries:** Generates six targeted research queries to explore different aspects of a company or individual's recent activities.
@@ -31,7 +31,7 @@ It analyses the collected information and generates a structured briefing to hel
 - **Evidence Gaps:** Highlights areas where available information is limited or insufficient.
 - **Source Transparency:** Includes research sources so users can independently verify important information.
 
-## 🧠 How It Works
+##  How It Works
 
 The application follows a research and analysis workflow:
 
@@ -59,7 +59,7 @@ The application follows a research and analysis workflow:
 
    The application presents the final report and provides an option to export it as a PDF.
 
-## 📊 What's Included in the Briefing?
+##  What's Included in the Briefing?
 
 The generated briefing is organized into the following sections:
 
@@ -73,7 +73,7 @@ The generated briefing is organized into the following sections:
 | Evidence Gaps | Areas where available research is limited |
 | Research Sources | Links to the collected information |
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -83,7 +83,7 @@ The generated briefing is organized into the following sections:
 | Google Gemini API | AI-powered analysis and briefing generation |
 | ReportLab | PDF generation |
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 Follow these steps to run the application locally.
 
@@ -145,7 +145,7 @@ streamlit run app.py
 
 The application will open in your browser.
 
-## 💡 Example Use Cases
+##  Example Use Cases
 
 The agent can be used to prepare for meetings involving:
 
@@ -166,7 +166,7 @@ Some example subjects for exploring the application include:
 
 These examples cover both company-level and individual-level research.
 
-## 🖥️ Application Preview
+##  Application Preview
 
 Screenshots for the application are included below .
 
@@ -183,7 +183,7 @@ Screenshots for the application are included below .
 ![PDF Report](https://github.com/satvik0297-del/pre-meeting-briefing-agent/blob/main/PDF%20Report.png?raw=true)
 
 
-## ⚠️ Limitations
+##  Limitations
 
 - Research quality depends on the availability and relevance of information returned by Tavily.
 - Lesser-known companies or individuals may have fewer publicly available sources.
@@ -191,7 +191,7 @@ Screenshots for the application are included below .
 - AI-generated analysis should be reviewed before being used for important business decisions.
 - Users should verify critical information through the original source links.
 
-## 🔮 Future Improvements
+## Future Improvements
 
 Potential improvements include:
 
@@ -201,14 +201,8 @@ Potential improvements include:
 - Improved research coverage for lesser-known entities.
 - Meeting-specific recommendations and deeper contextual analysis.
 
-## 👥 Team
 
-**Team Members**
-
-- Satvik Kapoor
-- Raj Aryan Mago
-
-## 📌 Project Information
+##  Project Information
 
 | Detail | Information |
 |---|---|
